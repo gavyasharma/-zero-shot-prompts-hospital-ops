@@ -4,7 +4,7 @@ Five tested zero-shot prompts for hospital front-office tasks, weak  vs strong, 
 
 **📚 Course:** Prompt Engineering, AI & ML | MBA Healthcare Management, Chitkara Business School  
 **📅 Day:** 1  
-**✍️ Author:** [Your Name]
+**✍️ Author:** [Gavya Sharma]
 
 ---
 
@@ -24,11 +24,11 @@ I used the **R-T-C-F-C Framework** to design effective prompts:
 
 | Task | Weak Prompt Score | Strong Prompt Score |
 |---|---|---|
-| Explain Bed Occupancy Rate to front-desk staff | [ ]/5 | [ ]/5 |
-| Summarise a NABH news paragraph | [ ]/5 | [ ]/5 |
-| Classify a patient complaint | [ ]/5 | [ ]/5 |
-| Translate fasting instructions into Hindi or Punjabi | [ ]/5 | [ ]/5 |
-| Draft an email to a TPA regarding a delayed claim | [ ]/5 | [ ]/5 |
+| Explain Bed Occupancy Rate to front-desk staff | [2]/5 | [5]/5 |
+| Summarise a NABH news paragraph | [3]/5 | [5]/5 |
+| Classify a patient complaint | [2]/5 | [5]/5 |
+| Translate fasting instructions into Hindi or Punjabi | [3]/5 | [5]/5 |
+| Draft an email to a TPA regarding a delayed claim | [2]/5 | [5]/5 |
 
 ## ⭐ Best Prompt (Example)
 
@@ -46,8 +46,8 @@ I used the **R-T-C-F-C Framework** to design effective prompts:
 
 ## 📂 Files Included
 
-1. `prompts.md` – All five strong prompts, ready for reuse.
-2. `Zero_Shot_Prompt_Log.xlsx` – A comparison of weak and strong prompts, including their evaluation scores.
+1. C:\Users\gavya\Downloads\Zero_Shot_Prompt_Log.xlsx– All five strong prompts, ready for reuse.
+2. C:\Users\gavya\Downloads\Five_Strong_Prompts_for_GitHub.docx– A comparison of weak and strong prompts, including their evaluation scores.
 
 ## 🚀 Skills Demonstrated
 
